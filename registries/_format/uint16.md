@@ -4,8 +4,6 @@ issue: 4564
 description: unsigned 16-bit integer
 base_type: number
 layout: default
-source: https://spec.openapis.org/oas/latest.html#data-types
-source_label: OAS
 ---
 
 {% capture summary %}
