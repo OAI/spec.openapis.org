@@ -104,7 +104,7 @@ is an object consisting of the key/value pair:
   { "beta": 2 },
   { "gamma": 3 },
   { "gamma": 4 }
-}
+]
 ```
 
 This distinction can be made clear to a deserializer by using `type: array` in the
