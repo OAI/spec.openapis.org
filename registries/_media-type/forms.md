@@ -22,19 +22,19 @@ media_types:
 references:
   - section: Encoding By Name
     anchor: encoding-by-name
-    parent: Encoding Usage and Restrictions
+    parentObject: Encoding Usage and Restrictions
     parentAnchor: encoding-usage-and-restrictions
   - section: Encoding By Position
     anchor: encoding-by-position
-    parent: Encoding Usage and Restrictions
+    parentObject: Encoding Usage and Restrictions
     parentAnchor: encoding-usage-and-restrictions
   - section: Encoding the `x-www-form-urlencoded` Media Type
     anchor: encoding-the-x-www-form-urlencoded-media-type
-    parent: Encoding Object
+    parentObject: Encoding Object
     parentAnchor: encoding-object
   - section: Encoding multipart Media Types
     anchor: encoding-multipart-media-types
-    parent: Encoding Object
+    parentObject: Encoding Object
     parentAnchor: encoding-object
   - section: "Appendix C: Using RFC6570-Based Serialization"
     anchor: appendix-c-using-rfc6570-based-serialization
