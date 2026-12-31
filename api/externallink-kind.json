@@ -1,0 +1,14 @@
+---
+title: External Link Kind API
+parent: API
+---
+{
+{% for page in site.externallink-kind %}"{{ page.slug }}": {
+  "slug": "{{ page.slug }}",
+  "issue": "{{ page.issue }}",
+  "description": "{{ page.description }}",
+  "url": "{{ site.baseurl }}{{ page.url }}",
+  "owner": "{{ page.owner }}"
+}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+}

@@ -55,6 +55,12 @@ collections:
     output: true
     permalink: /registry/:collection/:title
     order: 30
+  externallink-kind:
+    slug: externallink-kind
+    name: External Link Kind Registry
+    output: true
+    permalink: /registry/:collection/:title
+    order: 31
 exclude:
   - Gemfile
   - Gemfile.lock
